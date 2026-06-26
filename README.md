@@ -1,1 +1,1 @@
-# Marketing-Commpunication-Admissions
+# Marketing-Communication-Admissions
