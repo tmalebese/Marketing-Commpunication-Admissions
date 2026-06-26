@@ -1,0 +1,52 @@
+# Jekyll Configuration for Marketing Portfolio
+
+# Site settings
+title: "Marketing & Communication Portfolio"
+description: "Showcasing expertise in digital marketing, campaigns, analytics, brand strategy, and communications"
+baseurl: "/Marketing-Commpunication-Admissions"
+url: "https://tmalebese.github.io"
+author: "Tmalebese"
+email: "your.email@example.com"
+
+# Social links
+social:
+  twitter: "your_twitter"
+  linkedin: "your_linkedin"
+  github: "tmalebese"
+
+# Build settings
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Markdown processor
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# Collections
+collections:
+  case_studies:
+    output: true
+    permalink: /case-studies/:name/
+
+# Exclude from processing
+exclude:
+  - .gitignore
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+
+# Permalink structure
+permalink: /blog/:year/:month/:day/:title/
+
+# Pagination (if using jekyll-paginate)
+paginate: 10
+paginate_path: "/blog/page:num/"
